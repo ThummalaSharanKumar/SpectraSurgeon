@@ -1,0 +1,10 @@
+patient_id,capture_id,folder_name,hsi_path,gt_path
+5,1,005-01,data_processed\005-01\005-01_reflectance.npy,data_processed\005-01\005-01_ground_truth.npy
+8,1,008-01,data_processed\008-01\008-01_reflectance.npy,data_processed\008-01\008-01_ground_truth.npy
+8,2,008-02,data_processed\008-02\008-02_reflectance.npy,data_processed\008-02\008-02_ground_truth.npy
+10,3,010-03,data_processed\010-03\010-03_reflectance.npy,data_processed\010-03\010-03_ground_truth.npy
+13,1,013-01,data_processed\013-01\013-01_reflectance.npy,data_processed\013-01\013-01_ground_truth.npy
+14,1,014-01,data_processed\014-01\014-01_reflectance.npy,data_processed\014-01\014-01_ground_truth.npy
+17,1,017-01,data_processed\017-01\017-01_reflectance.npy,data_processed\017-01\017-01_ground_truth.npy
+26,2,026-02,data_processed\026-02\026-02_reflectance.npy,data_processed\026-02\026-02_ground_truth.npy
+38,1,038-01,data_processed\038-01\038-01_reflectance.npy,data_processed\038-01\038-01_ground_truth.npy

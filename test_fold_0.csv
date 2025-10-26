@@ -1,0 +1,17 @@
+patient_id,capture_id,folder_name,hsi_path,gt_path
+13,1,013-01,data_processed\013-01\013-01_reflectance.npy,data_processed\013-01\013-01_ground_truth.npy
+16,1,016-01,data_processed\016-01\016-01_reflectance.npy,data_processed\016-01\016-01_ground_truth.npy
+16,2,016-02,data_processed\016-02\016-02_reflectance.npy,data_processed\016-02\016-02_ground_truth.npy
+16,3,016-03,data_processed\016-03\016-03_reflectance.npy,data_processed\016-03\016-03_ground_truth.npy
+16,4,016-04,data_processed\016-04\016-04_reflectance.npy,data_processed\016-04\016-04_ground_truth.npy
+16,5,016-05,data_processed\016-05\016-05_reflectance.npy,data_processed\016-05\016-05_ground_truth.npy
+19,1,019-01,data_processed\019-01\019-01_reflectance.npy,data_processed\019-01\019-01_ground_truth.npy
+25,2,025-02,data_processed\025-02\025-02_reflectance.npy,data_processed\025-02\025-02_ground_truth.npy
+28,3,028-03,data_processed\028-03\028-03_reflectance.npy,data_processed\028-03\028-03_ground_truth.npy
+28,4,028-04,data_processed\028-04\028-04_reflectance.npy,data_processed\028-04\028-04_ground_truth.npy
+28,5,028-05,data_processed\028-05\028-05_reflectance.npy,data_processed\028-05\028-05_ground_truth.npy
+43,1,043-01,data_processed\043-01\043-01_reflectance.npy,data_processed\043-01\043-01_ground_truth.npy
+43,2,043-02,data_processed\043-02\043-02_reflectance.npy,data_processed\043-02\043-02_ground_truth.npy
+43,4,043-04,data_processed\043-04\043-04_reflectance.npy,data_processed\043-04\043-04_ground_truth.npy
+53,1,053-01,data_processed\053-01\053-01_reflectance.npy,data_processed\053-01\053-01_ground_truth.npy
+58,2,058-02,data_processed\058-02\058-02_reflectance.npy,data_processed\058-02\058-02_ground_truth.npy

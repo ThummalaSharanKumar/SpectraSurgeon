@@ -1,0 +1,35 @@
+# Python virtual environment
+/.venv/
+venv/
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# --- Project-Specific Data & Results ---
+
+# 1. All raw and processed data
+# This is the most important rule for you
+data_raw/
+data_processed/
+
+# 2. All generated results (models, scalers, predictions, plots)
+# This will ignore the *entire* results folder and its contents
+results/
+
+# 3. Data files we created for testing
+colab_test_data.pkl
+
+# 4. Jupyter/Colab checkpoints
+.ipynb_checkpoints/

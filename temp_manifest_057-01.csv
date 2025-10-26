@@ -1,0 +1,2 @@
+patient_id,capture_id,folder_name,hsi_path,gt_path
+057,01,057-01,data_processed\057-01\057-01_reflectance.npy,data_processed\057-01\057-01_ground_truth.npy
